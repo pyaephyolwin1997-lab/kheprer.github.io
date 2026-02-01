@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kheprer | ML Gaming Content Hub</title>
+  <meta name="description" content="Kheprer – Mobile Legends content creator. ML tips, drafts, strategies, and smart plays." />
+  <style>
+    :root {
+      --yellow: #f5b400;
+      --black: #0f0f0f;
+      --gray: #1c1c1c;
+      --text: #eaeaea;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background: var(--black);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    a { color: var(--yellow); text-decoration: none; }
+
+    header {
+      background: linear-gradient(135deg, var(--yellow), #ffcc33);
+      color: #000;
+      padding: 3rem 1rem;
+      text-align: center;
+    }
+    header h1 {
+      font-size: 3rem;
+      margin: 0;
+    }
+    header p {
+      font-size: 1.1rem;
+      margin-top: 0.5rem;
+      font-weight: 600;
+    }
+
+    section {
+      max-width: 1100px;
+      margin: auto;
+      padding: 3rem 1rem;
+    }
+
+    .about {
+      display: grid;
+      grid-template-columns: 1fr 2fr;
+      gap: 2rem;
+    }
+    .avatar {
+      background: var(--gray);
+      border-radius: 16px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.9rem;
+      color: #aaa;
+    }
+
+    h2 {
+      color: var(--yellow);
+      margin-top: 0;
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 1.5rem;
+    }
+    .card {
+      background: var(--gray);
+      border-radius: 16px;
+      padding: 1.5rem;
+      transition: transform 0.2s ease;
+    }
+    .card:hover { transform: translateY(-5px); }
+
+    .tag {
+      display: inline-block;
+      background: #000;
+      color: var(--yellow);
+      padding: 0.2rem 0.6rem;
+      border-radius: 999px;
+      font-size: 0.75rem;
+      margin-bottom: 0.5rem;
+    }
+
+    .cta {
+      text-align: center;
+      background: #111;
+      border-radius: 20px;
+      padding: 3rem 1rem;
+    }
+    .cta a {
+      display: inline-block;
+      margin-top: 1rem;
+      padding: 0.8rem 1.5rem;
+      background: var(--yellow);
+      color: #000;
+      border-radius: 999px;
+      font-weight: bold;
+    }
+
+    footer {
+      text-align: center;
+      padding: 2rem 1rem;
+      color: #777;
+      font-size: 0.85rem;
+    }
+
+    @media (max-width: 768px) {
+      .about { grid-template-columns: 1fr; }
+      header h1 { font-size: 2.2rem; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>KHEPRER</h1>
+    <p>Mobile Legends Content Hub · Smart Drafts · Winning Plays</p>
+  </header>
+
+  <section class="about">
+    <div class="avatar">
+      <p>LOGO / PANDA IMAGE</p>
+    </div>
+    <div>
+      <h2>About Kheprer</h2>
+      <p>
+        I’m <strong>Kheprer</strong>, a Mobile Legends content creator focused on
+        <strong>strategy, drafts, and decision-making</strong> — not just flashy clips.
+        This site is my personal brand and content hub, where I break down the game
+        to help players <strong>win more consistently</strong>.
+      </p>
+      <p>
+        Expect pro-level thinking explained in simple ways.
+      </p>
+    </div>
+  </section>
+
+  <section>
+    <h2>Content Hub</h2>
+    <div class="cards">
+      <div class="card">
+        <span class="tag">GUIDE</span>
+        <h3>Drafting Like a Pro</h3>
+        <p>Hero priorities, counters, and draft flow explained for ranked & tournaments.</p>
+      </div>
+      <div class="card">
+        <span class="tag">ANALYSIS</span>
+        <h3>Pro Match Breakdown</h3>
+        <p>Game-by-game analysis of MPL, M-series, and top team drafts.</p>
+      </div>
+      <div class="card">
+        <span class="tag">TIPS</span>
+        <h3>Ranked Climb Mistakes</h3>
+        <p>Small decisions that lose games — and how to fix them.</p>
+      </div>
+      <div class="card">
+        <span class="tag">SHORTS</span>
+        <h3>Reels & Shorts</h3>
+        <p>Quick insights, hero tips, and meta updates in under 30 seconds.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta">
+    <h2>Follow & Learn</h2>
+    <p>New ML content posted regularly on Facebook and future platforms.</p>
+    <a href="#">Facebook Page</a>
+  </section>
+
+  <footer>
+    © 2026 Kheprer · Mobile Legends Content Creator
+  </footer>
+
+</body>
+</html>
